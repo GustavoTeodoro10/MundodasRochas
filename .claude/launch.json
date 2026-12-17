@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mundodasrochas",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "7430", "--directory", "C:/Users/Teodoro Ferrarez/Desktop/TeoCode/Sites/MundodasRochas"],
+      "port": 7430
+    }
+  ]
+}
